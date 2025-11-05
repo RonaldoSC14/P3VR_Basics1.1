@@ -1,2 +1,2 @@
-# P3VR_Basics1.1
+# VRRoomSernaP3
 Creating a repo for my VR Basic 1.1 project
